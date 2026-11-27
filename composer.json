@@ -8,7 +8,11 @@
     "pantono/utilities": "^1.0",
     "pantono/phinx": "^0.16",
     "pantono/database": "^1.0",
-    "pantono/core": "^1.0"
+    "pantono/core": "^1.0",
+    "pantono/config": "^1.0",
+    "symfony/console": "^8.0",
+    "symfony/event-dispatcher": "^8.0",
+    "symfony/yaml": "^8.0"
   },
   "require-dev": {
     "phpunit/phpunit": "^13",

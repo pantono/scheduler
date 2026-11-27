@@ -1,0 +1,15 @@
+Scheduler:
+  class: Pantono\Scheduler\Scheduler
+  parameters:
+    - "@ScheduleLoader"
+    - :Pantono\Scheduler\Repository\SchedulerRepository
+    - "@ScheduledJobRunner"
+    - "@EventDispatcher"
+ScheduleLoader:
+  class: Pantono\Scheduler\ScheduleLoader
+  parameters:
+    - "@Config"
+ScheduledJobRunner:
+  class: Pantono\Scheduler\Runner\ProcessJobRunner
+  parameters:
+    - "@Config"

@@ -1,0 +1,6 @@
+schedule_run:
+  class: Pantono\Scheduler\Command\RunSchedule
+schedule_list:
+  class: Pantono\Scheduler\Command\ListSchedule
+schedule_prune:
+  class: Pantono\Scheduler\Command\PruneScheduleRuns

@@ -18,9 +18,9 @@ class TestDatabase
                 $this->getDoctrineConnection()->executeStatement('PRAGMA foreign_keys = ' . ($enabled ? 'ON' : 'OFF'));
             }
         };
-        require_once __DIR__ . '/../../migrations/20261128000001_scheduler_migration.php';
+        require_once __DIR__ . '/../../migrations/20190100100001_scheduler_migration.php';
         $adapter = new SQLiteAdapter(['adapter' => 'sqlite', 'connection' => $db->getDoctrineConnection()->getNativeConnection()], null, new NullOutput());
-        $migration = new \SchedulerMigration('test', 20261128000001);
+        $migration = new \SchedulerMigration('test', 20190100100001);
         $migration->setAdapter($adapter);
         $migration->change();
         return $db;
