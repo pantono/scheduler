@@ -1,0 +1,8 @@
+# Jobs this module brings. An application can switch one off in its own conf/schedule.yml with:
+#   schedule_prune_runs:
+#     enabled: false
+schedule_prune_runs:
+  description: Delete scheduler run history older than 30 days
+  expression: '15 3 * * *'
+  command: 'schedule:prune'
+  arguments: ['--days=30']
